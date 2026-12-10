@@ -13,16 +13,16 @@ docker run -it --rm -p 8888:8888 almondsh/almond:latest
 
 Run a specific Almond release:
 ```bash
-docker run -it --rm -p 8888:8888 almondsh/almond:v0.16.0
+docker run -it --rm -p 8888:8888 almondsh/almond:0.16.0
 ```
 
 Run a specific Almond release with a single Scala version:
 ```bash
-docker run -it --rm -p 8888:8888 almondsh/almond:v0.16.0-scala-2.13.18
+docker run -it --rm -p 8888:8888 almondsh/almond:0.16.0-scala-2.13.18
 ```
 
-The `latest` and `v0.16.0` images include kernels for Scala 3, Scala 2.13, and Scala 2.12,
-while the `v0.16.0-scala-…` images include only the Scala version in their tag.
+The `latest` and `0.16.0` images include kernels for Scala 3, Scala 2.13, and Scala 2.12,
+while the `0.16.0-scala-…` images include only the Scala version in their tag.
 See [Supported versions](install-versions.md) for compatible Almond and Scala versions.
 
 ## Mounting local notebooks
