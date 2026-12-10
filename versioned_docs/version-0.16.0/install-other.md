@@ -15,7 +15,7 @@ counterparts for Windows).
 You do not need `cs` installed to use them — only a `java` command matching the Scala version (see
 [Supported versions](install-versions.md)):
 ```bash
-curl -fLo almond https://github.com/almond-sh/almond/releases/download/vv0.16.0/almond-scala-2.13
+curl -fLo almond https://github.com/almond-sh/almond/releases/download/v0.16.0/almond-scala-2.13
 chmod +x almond
 ./almond --install
 rm -f almond # safe to remove after --install, as it copies itself to the kernel directory

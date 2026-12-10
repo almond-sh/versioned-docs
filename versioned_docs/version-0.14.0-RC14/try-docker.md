@@ -12,12 +12,12 @@ $ docker run -it --rm -p 8888:8888 almondsh/almond:latest
 
 Run a specific version with
 ```
-$ docker run -it --rm -p 8888:8888 almondsh/almond:v0.14.0-RC14
+$ docker run -it --rm -p 8888:8888 almondsh/almond:0.14.0-RC14
 ```
 
 Run a specific version with a specific Scala version with
 ```
-$ docker run -it --rm -p 8888:8888 almondsh/almond:v0.14.0-RC14-scala-2.13.12
+$ docker run -it --rm -p 8888:8888 almondsh/almond:0.14.0-RC14-scala-2.13.12
 ```
 
 See [here](install-versions.md) for the compatible Almond versions / Scala
