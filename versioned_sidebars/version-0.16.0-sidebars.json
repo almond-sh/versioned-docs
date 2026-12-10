@@ -1,0 +1,43 @@
+{
+  "docs": {
+    "Getting started": [
+      "intro",
+      "try-online",
+      "try-docker"
+    ],
+    "Installation": [
+      "quick-start-install",
+      "install-multiple",
+      "install-versions",
+      "install-other",
+      "install-proxies",
+      "install-options",
+      "install-advanced"
+    ],
+    "Usage": [
+      "usage-notebooks",
+      "usage-directives",
+      "usage-completion",
+      "usage-compiler-options",
+      "usage-debugger",
+      "usage-extensions",
+      "usage-widgets",
+      "usage-plotting",
+      "usage-python",
+      "usage-spark",
+      "usage-toree"
+    ],
+    "User API": [
+      "api",
+      "api-jupyter",
+      "api-ammonite",
+      "api-access-instances"
+    ],
+    "Development": [
+      "dev-from-sources",
+      "dev-libraries",
+      "dev-custom-kernel",
+      "dev-website"
+    ]
+  }
+}
