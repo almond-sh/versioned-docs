@@ -25,7 +25,19 @@ The `latest` and `0.16.0` images include kernels for Scala 3, Scala 2.13, and Sc
 while the `0.16.0-scala-…` images include only the Scala version in their tag.
 See [Supported versions](install-versions.md) for compatible Almond and Scala versions.
 
-## Mounting local notebooks
+## Example notebooks
+
+Run the [example notebooks](https://github.com/almond-sh/examples), along with what they need
+(Python libraries, Graphviz, Spark settings, …), on top of the latest release image:
+```bash
+docker run -it --rm -p 8888:8888 almondsh/examples
+```
+
+The [`almondsh/examples`](https://hub.docker.com/r/almondsh/examples) images are published from the
+`main` branch of the examples repository after their notebooks ran fine. `almondsh/examples:next`
+runs them with the latest snapshot of Almond instead. To try the examples without installing
+anything, run them [on Binder](try-online.md).
+
 
 Snapshot images, with kernels for Scala 3, Scala 2.13 and Scala 2.12 built from the latest
 commit of the `main` branch of Almond, are published on
