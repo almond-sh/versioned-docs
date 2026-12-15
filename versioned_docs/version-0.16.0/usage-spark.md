@@ -19,6 +19,19 @@ as live stage progress bars, Spark UI links, HTML DataFrame tables, and `%%sql` 
 - **Java versions**: Spark 4.x requires Java 17+. Spark 3.x works on Java 8/11 out of the box, or
   on Java 17+ with the [`--add-opens` Java options](#java-options) below.
 
+:::note
+Almond `0.16.0` only: it defaults to `almond-spark` `0.16.0`, which was built against an earlier
+Almond API. Creating a `NotebookSparkSession` can then fail with a `NoSuchMethodError` when Spark
+logs to a file. Pass
+[`--default-almond-spark-version 0.16.1`](install-options.md#--default-almond-spark-version)
+along `--install` to use `almond-spark` `0.16.1` instead, like
+```bash
+cs launch --use-bootstrap almond:0.16.0 --scala 2.13.18 -- \
+  --install --default-almond-spark-version 0.16.1
+```
+Other Almond versions don't need this option.
+:::
+
 ## Quick start
 
 By default, *almond-spark* does not require a local Spark installation — load Spark in a cell like
